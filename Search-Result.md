@@ -1,0 +1,2 @@
+> <p> "Search Result"
+* in the search result page there will be recommended books based on the search that we did. Every book will be a separate component and we will be able to click on it and select it.
